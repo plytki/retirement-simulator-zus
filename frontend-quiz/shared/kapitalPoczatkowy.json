@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "zrodlo": "ZUS - Departament Statystyki i Prognoz Aktuarialnych",
+    "opis": "Przeciętna wysokość kapitału początkowego według stażu na 31.XII.1998 r.",
+    "dataReferencji": "1998-12-31",
+    "uwaga": "Wartości statystyczne używane do szacowania kapitału początkowego dla osób pracujących przed reformą 1999 r."
+  },
+  "tabela": [
+    {
+      "stazLata": 1,
+      "mezczyzni": 7402,
+      "kobiety": 6578
+    },
+    {
+      "stazLata": 5,
+      "mezczyzni": 23219,
+      "kobiety": 21832
+    },
+    {
+      "stazLata": 10,
+      "mezczyzni": 43734,
+      "kobiety": 45535
+    },
+    {
+      "stazLata": 15,
+      "mezczyzni": 69682,
+      "kobiety": 76052
+    },
+    {
+      "stazLata": 20,
+      "mezczyzni": 99937,
+      "kobiety": 111358
+    }
+  ]
+}

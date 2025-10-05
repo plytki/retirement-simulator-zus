@@ -1,0 +1,315 @@
+Lp,NR TERYT,WOJEWÓDZTWO,POWIAT,JEDNOSTKA,MIEJSCOWOŚĆ,KWOTA DOFINANSOWANIA
+1,0201000,dolnośląskie,bolesławiecki,Powiat Bolesławiecki,Bolesławiec,269 286
+2,0202000,dolnośląskie,dzierżoniowski,Powiat Dzierżoniowski,Dzierżoniów,299 805
+3,0203000,dolnośląskie,głogowski,Powiat Głogowski,Głogów,100 000
+4,0204000,dolnośląskie,górowski,Powiat Górowski,Góra,103 656
+5,0205000,dolnośląskie,jaworski,Powiat Jaworski,Jawor,149 202
+6,0206000,dolnośląskie,karkonoski,Powiat Karkonoski,Jelenia Góra,189 999
+7,0207000,dolnośląskie,kamiennogórski,Powiat Kamiennogórski,Kamienna Góra,128 472
+8,0208000,dolnośląskie,kłodzki,Powiat Kłodzki,Kłodzko,350 000
+9,0209000,dolnośląskie,legnicki,Powiat Legnicki,Legnica,165 330
+10,0210000,dolnośląskie,lubański,Powiat Lubański,Lubań,161 556
+11,0211000,dolnośląskie,lubiński,Powiat Lubiński,Lubin,100 000
+12,0212000,dolnośląskie,lwówecki,Powiat Lwówecki,Lwówek Śląski,136 797
+13,0213000,dolnośląskie,milicki,Powiat Milicki,Milicz,110 400
+14,0214000,dolnośląskie,oleśnicki,Powiat Oleśnicki,Oleśnica,321 804
+15,0215000,dolnośląskie,oławski,Powiat Oławski,Oława,100 000
+16,0216000,dolnośląskie,polkowicki,Powiat Polkowicki,Polkowice,100 000
+17,0217000,dolnośląskie,strzeliński,Powiat Strzeliński,Strzelin,129 663
+18,0218000,dolnośląskie,średzki,Powiat Średzki,Środa Śląska,166 524
+19,0219000,dolnośląskie,świdnicki,Powiat Świdnicki,Świdnica,350 000
+20,0220000,dolnośląskie,trzebnicki,Powiat Trzebnicki,Trzebnica,100 000
+21,0221000,dolnośląskie,wałbrzyski,Powiat Wałbrzyski,Wałbrzych,165 321
+22,0222000,dolnośląskie,wołowski,Powiat Wołowski,Wołów,139 869
+23,0223000,dolnośląskie,wrocławski,Powiat Wrocławski,Wrocław,100 000
+24,0224000,dolnośląskie,ząbkowicki,Powiat Ząbkowicki,Ząbkowice Śl.,192 240
+25,0225000,dolnośląskie,zgorzelecki,Powiat Zgorzelecki,Zgorzelec,265 158
+26,0226000,dolnośląskie,złotoryjski,Powiat Złotoryjski,Złotoryja,129 114
+27,0401000,kujawsko-pomorskie,aleksandrowski,Powiat Aleksandrowski,Aleksandrów Kujawski,164 673
+28,0402000,kujawsko-pomorskie,brodnicki,Powiat Brodnicki,Brodnica,237 069
+29,0403000,kujawsko-pomorskie,bydgoski,Powiat Bydgoski,Bydgoszcz,100 000
+30,0404000,kujawsko-pomorskie,chełmiński,Powiat Chełmiński,Chełmno,154 971
+31,0405000,kujawsko-pomorskie,golubsko-dobrzyński,Powiat Golubsko-Dobrzyński,Golub - Dobrzyń,134 565
+32,0406000,kujawsko-pomorskie,grudziądzki,Powiat Grudziądzki,Grudziądz,120 915
+33,0407000,kujawsko-pomorskie,inowrocławski,Powiat Inowrocławski,Inowrocław,350 000
+34,0408000,kujawsko-pomorskie,lipnowski,Powiat Lipnowski,Lipno,196 350
+35,0409000,kujawsko-pomorskie,mogileński,Powiat Mogileński,Mogilno,136 446
+36,0410000,kujawsko-pomorskie,nakielski,Powiat Nakielski,Nakło nad Notecią,258 357
+37,0411000,kujawsko-pomorskie,radziejowski,Powiat Radziejowski,Radziejów,120 075
+38,0412000,kujawsko-pomorskie,rypiński,Powiat Rypiński,Rypin,130 170
+39,0413000,kujawsko-pomorskie,sępoleński, Powiat Sępoleński,Sępólno Krajeńskie,122 478
+40,0414000,kujawsko-pomorskie,świecki,Powiat Świecki,Świecie,296 109
+41,0415000,kujawsko-pomorskie,toruński,Powiat Toruński,Toruń,328 695
+42,0416000,kujawsko-pomorskie,tucholski,Powiat Tucholski,Tuchola,144 966
+43,0417000,kujawsko-pomorskie,wąbrzeski, Powiat Wąbrzeski,Wąbrzeźno,102 120
+44,0418000,kujawsko-pomorskie,włocławski,Powiat Włocławski,Włocławek,256 938
+45,0419000,kujawsko-pomorskie,żniński,Powiat Żniński,Żnin,209 658
+46,0601000,lubelskie,bialski,Powiat Bialski,Biała Podlaska,329 874
+47,0602000,lubelskie,biłgorajski,Powiat Biłgorajski,Biłgoraj,300 999
+48,0603000,lubelskie,chełmski,Powiat Chełmski,Chełm,232 506
+49,0604000,lubelskie,hrubieszowski,Powiat Hrubieszowski,Hrubieszów,186 027
+50,0605000,lubelskie,janowski,Powiat Janowski,Janów Lubelski,135 426
+51,0606000,lubelskie,krasnostawski,Powiat Krasnostawski,Krasnystaw,187 656
+52,0607000,lubelskie,kraśnicki,Powiat Kraśnicki,Kraśnik,283 593
+53,0608000,lubelskie,lubartowski,Powiat Lubartowski,Lubartów,263 550
+54,0609000,lubelskie,lubelski,Powiat Lubelski,Lublin,350 000
+55,0610000,lubelskie,łęczyński,Powiat Łęczyński,Łęczna,171 654
+56,0611000,lubelskie,łukowski,Powiat Łukowski,Łuków,318 639
+57,0612000,lubelskie,opolski,Powiat Opolski,Opole Lubelskie,176 118
+58,0613000,lubelskie,parczewski,Powiat Parczewski,Parczew,103 116
+59,0614000,lubelskie ,puławski,Powiat Puławski,Puławy ,337 152
+60,0615000,lubelskie,radzyński,Powiat Radzyński,Radzyń Podlaski,174 894
+61,0616000,lubelskie,rycki,Powiat Rycki,Ryki,166 590
+62,0617000,lubelskie,świdnicki,Powiat Świdnicki,Świdnik,214 296
+63,0618000,lubelskie,tomaszowski,Powiat Tomaszowski,Tomaszów Lubelski,245 832
+64,0619000,lubelskie,włodawski,Powiat Włodawski,Włodawa,113 967
+65,0620000,lubelskie,zamojski,Powiat Zamojski,Zamość,316 062
+66, 0801000,lubuskie,gorzowski,Powiat Gorzowski,Gorzów Wlkp.,216 873
+67,0802000,lubuskie,krośnieński,Powiat Krośnieński,Krosno Odrzańskie,163 794
+68,0803000,lubuskie,międzyrzecki,Powiat Międzyrzecki,Międzyrzecz,171 300
+69,0804000,lubuskie,nowosolski,Powiat Nowosolski,Nowa Sól,257 199
+70,0805000,lubuskie,słubicki,Powiat Słubicki,Słubice,140 832
+71,0806000,lubuskie,strzelecko-drezdenecki,Powiat Strzelecko-Drezdenecki,Strzelce Krajeńskie,145 863
+72,0807000,lubuskie,sulęciński,Powiat Sulęciński,Sulęcin,105 000
+73,0808000,lubuskie,świebodziński,Powiat Świebodziński,Świebodzin,166 560
+74,0812000,lubuskie,wschowski,Powiat Wschowski,Wschowa,115 839
+75,0809000,lubuskie,zielonogórski,Powiat Zielonogórski,Zielona Góra,227 019
+76,0810000,lubuskie,żagański,Powiat Żagański,Żagań,234 444
+77,0811000,lubuskie,żarski,Powiat Żarski,Żary,286 269
+78,1001000,łódzkie,bełchatowski,Powiat Bełchatowski,Bełchatów,100 000
+79,1021000,łódzkie,brzeziński,Powiat Brzeziński,Brzeziny,100 000
+80,1002000,łódzkie,kutnowski,Powiat Kutnowski,Kutno,286 548
+81,1003000,łódzkie,łaski,Powiat Łaski,Łask,149 208
+82,1004000,łódzkie,łęczycki,Powiat Łęczycki,Łęczyca,147 858
+83,1005000,łódzkie,łowicki,Powiat Łowicki,Łowicz,232 842
+84,1006000,łódzkie,łódzki wschodni,Powiat Łódzki Wschodni,Łodź,100 000
+85,1007000,łódzkie,opoczyński,Powiat Opoczyński,Opoczno,226 572
+86,1008000,łódzkie,pabianicki,Powiat Pabianicki,Pabianice,100 000
+87,1009000,łódzkie,pajęczański,Powiat Pajęczański,Pajęczno,152 856
+88,1010000,łódzkie,piotrkowski,Powiat Piotrkowski,Piotrków Trybunalski,273 624
+89,1011000,łódzkie,poddębicki,Powiat Poddębicki,Poddębice,122 718
+90,1012000,łódzkie,radomszczański,Powiat Radomszczański,Radomsko,335 088
+91,1013000,łódzkie,rawski,Powiat Rawski,Rawa Mazowiecka,145 155
+92,1014000,łódzkie,sieradzki,Powiat Sieradzki,Sieradz,350 000
+93,1015000,łódzkie,skierniewicki,Powiat Skierniewicki,Skierniewice,114 519
+94,1016000,łódzkie,tomaszowski,Powiat Tomaszowski,Tomaszów Mazowiecki,347 205
+95,1017000,łódzkie,wieluński,Powiat Wieluński,Wieluń,227 208
+96,1018000,łódzkie,wieruszowski,Powiat Wieruszowski,Wieruszów,125 952
+97,1019000,łódzkie,zduńskowolski,Powiat Zduńskowolski,Zduńska Wola,198 192
+98,1020000,łódzkie,zgierski,Powiat Zgierski,Zgierz,350 000
+99,1201000,małopolskie,bocheński,Powiat Bocheński,Bochnia,320 841
+100,1202000,małopolskie,brzeski,Powiat Brzeski,Brzesko,279 105
+101,1203000,małopolskie,chrzanowski,Powiat Chrzanowski,Chrzanów,350 000
+102,1204000,małopolskie,dąbrowski,Powiat Dąbrowski,Dąbrowa Tarnowska,176 931
+103,1205000,małopolskie,gorlicki,Powiat Gorlicki,Gorlice,325 461
+104,1206000,małopolskie,krakowski,Powiat Krakowski,Kraków,100 000
+105,1207000,małopolskie,limanowski,Powiat Limanowski,Limanowa,350 000
+106,1208000,małopolskie,miechowski,Powiat Miechowski,Miechów,145 392
+107,1209000,małopolskie,myślenicki,Powiat Myślenicki,Myślenice,350 000
+108,1210000,małopolskie,nowosądecki,Powiat Nowosądecki,Nowy Sącz,350 000
+109,1211000,małopolskie,nowotarski,Powiat Nowotarski,Nowy Targ,350 000
+110,1212000,małopolskie,olkuski,Powiat Olkuski,Olkusz,100 000
+111,1213000,małopolskie,oświęcimski,Powiat Oświęcimski,Oświęcim,350 000
+112,1214000,małopolskie,proszowicki,Powiat Proszowicki,Proszowice,129 171
+113,1215000,małopolskie,suski,Powiat Suski,Sucha Beskidzka,251 283
+114,1216000,małopolskie,tarnowski,Powiat Tarnowski,Tarnów,350 000
+115,1217000,małopolskie,tatrzański,Powiat Tatrzański,Zakopane,204 147
+116,1218000,małopolskie,wadowicki,Powiat Wadowicki,Wadowice,350 000
+117,1219000,małopolskie,wielicki,Powiat Wielicki,Wieliczka,100 000
+118,1401000,mazowieckie,białobrzeski,Powiat Białobrzeski,Białobrzegi,100 000
+119,1402000,mazowieckie,ciechanowski,Powiat Ciechanowski,Ciechanów,266 673
+120,1403000,mazowieckie,garwoliński,Powiat Garwoliński,Garwolin,325 902
+121,1404000,mazowieckie,gostyniński,Powiat Gostyniński,Gostynin,133 743
+122,1405000,mazowieckie,grodziski,Powiat Grodziski,Grodzisk Mazowiecki,100 000
+123,1406000,mazowieckie,grójecki,Powiat Grójecki,Grójec,293 937
+124,1407000,mazowieckie,kozienicki,Powiat Kozienicki,Kozienice,178 776
+125,1408000,mazowieckie,legionowski,Powiat Legionowski,Legionowo,100 000
+126,1409000,mazowieckie,lipski,Powiat Lipski,Lipsko,100 794
+127,1410000,mazowieckie,łosicki,Powiat Łosicki,Łosice,100 000
+128,1411000,mazowieckie,makowski,Powiat Makowski,Maków Mazowiecki,133 314
+129,1412000,mazowieckie,miński,Powiat Miński,Mińsk Mazowiecki,100 000
+130,1413000,mazowieckie,mławski,Powiat Mławski,Mława,216 807
+131,1414000,mazowieckie,nowodworski,Powiat Nowodworski,Nowy Dwór Mazowiecki,100 000
+132,1415000,mazowieckie,ostrołęcki,Powiat Ostrołęcki,Ostrołęka,265 491
+133,1416000,mazowieckie,ostrowski,Powiat Ostrowski,Ostrów Mazowiecka,215 370
+134,1417000,mazowieckie,otwocki,Powiat Otwocki,Otwock,100 000
+135,1418000,mazowieckie,piaseczyński,Powiat Piaseczyński,Piaseczno,100 000
+136,1419000,mazowieckie,płocki,Powiat Płocki,Płock,332 226
+137,1420000,mazowieckie,płoński,Powiat Płoński,Płońsk,260 013
+138,1421000,mazowieckie,pruszkowski,Powiat Pruszkowski,Pruszków,100 000
+139,1422000,mazowieckie,przasnyski,Powiat Przasnyski,Przasnysz,156 303
+140,1423000,mazowieckie,przysuski,Powiat Przysuski,Przysucha,123 378
+141,1424000,mazowieckie,pułtuski,Powiat Pułtuski,Pułtusk,155 223
+142,1425000,mazowieckie,radomski,Powiat Radomski,Radom,350 000
+143,1426000,mazowieckie,siedlecki,Powiat Siedlecki,Siedlce,244 155
+144,1427000,mazowieckie,sierpecki,Powiat Sierpecki,Sierpc,154 602
+145,1428000,mazowieckie,sochaczewski,Powiat Sochaczewski,Sochaczew,100 000
+146,1429000,mazowieckie,sokołowski,Powiat Sokołowski,Sokołów Podlaski,159 882
+147,1430000,mazowieckie,szydłowiecki,Powiat Szydłowiecki,Szydłowiec,118 020
+148,1432000,mazowieckie,warszawski zachodni,Powiat Warszawski Zachodni,Ożarów Mazowiecki,100 000
+149,1433000,mazowieckie,węgrowski,Powiat Węgrowski,Węgrów,196 230
+150,1434000,mazowieckie,wołomiński,Powiat Wołomiński,Wołomin,100 000
+151,1435000,mazowieckie,wyszkowski,Powiat Wyszkowski,Wyszków,222 630
+152,1436000,mazowieckie,zwoleński,Powiat Zwoleński,Zwoleń,107 625
+153,1437000,mazowieckie,żuromiński,Powiat Żuromiński,Żuromin,114 606
+154,1438000,mazowieckie,żyrardowski,Powiat Żyrardowski,Żyrardów,100 000
+155,1601000,opolskie,brzeski,Powiat Brzeski,Brzeg,267 846
+156,1602000,opolskie,głubczycki,Powiat Głubczycki,Głubczyce,135 045
+157,1603000,opolskie,kędzierzyńsko-kozielski,Powiat Kędzierzyńsko-Kozielski,Kędzierzyn Koźle,279 003
+158,1604000,opolskie,kluczborski,Powiat Kluczborski,Kluczbork,195 078
+159,1605000,opolskie,krapkowicki,Powiat Krapkowicki,Krapkowice,189 588
+160,1606000,opolskie,namysłowski,Powiat Namysłowski,Namysłów,127 629
+161,1607000,opolskie,nyski,Powiat Nyski,Nysa,350 000
+162,1608000,opolskie,oleski,Powiat Oleski,Olesno,191 364
+163,1609000,opolskie,opolski,Powiat Opolski,Opole,350 000
+164,1610000,opolskie,prudnicki,Powiat Prudnicki,Prudnik,164 295
+165,1611000,opolskie,strzelecki,Powiat Strzelecki,Strzelce Opolskie,221 769
+166,1801000,podkarpackie,bieszczadzki,Powiat Bieszczadzki,Ustrzyki Dolne,100 000
+167,1802000,podkarpackie,brzozowski,Powiat Brzozowski,Brzozów,196 119
+168,1803000,podkarpackie,dębicki,Powiat Dębicki,Dębica,350 000
+169,1804000,podkarpackie,jarosławski,Powiat Jarosławski,Jarosław,350 000
+170,1805000,podkarpackie,jasielski,Powiat Jasielski,Jasło,338 589
+171,1806000,podkarpackie,kolbuszowski,Powiat Kolbuszowski,Kolbuszowa,186 117
+172,1807000,podkarpackie,krośnieński,Powiat Krośnieński,Krosno,335 715
+173,1821000,podkarpackie,leski,Powiat Leski,Lesko,100 000
+174,1808000,podkarpackie,leżajski,Powiat Leżajski,Leżajsk,206 988
+175,1809000,podkarpackie,lubaczowski,Powiat Lubaczowski,Lubaczów,164 133
+176,1810000,podkarpackie,łańcucki,Powiat Łańcucki,Łańcut,243 678
+177,1811000,podkarpackie,mielecki,Powiat Mielecki,Mielec,350 000
+178,1812000,podkarpackie,niżański,Powiat Niżański,Nisko,198 663
+179,1813000,podkarpackie,przemyski,Powiat Przemyski,Przemyśl,221 757
+180,1814000,podkarpackie,przeworski,Powiat Przeworski,Przeworsk,233 937
+181,1815000,podkarpackie,ropczycko-sędziszowski,Powiat Ropczycko-Sędziszowski,Ropczyce,223 719
+182,1816000,podkarpackie,rzeszowski,Powiat Rzeszowski,Rzeszów,350 000
+183,1817000,podkarpackie,sanocki,Powiat Sanocki,Sanok,281 454
+184,1818000,podkarpackie,stalowowolski,Powiat Stalowowolski,Stalowa Wola,316 293
+185,1819000,podkarpackie,strzyżowski,Powiat Strzyżowski,Strzyżów,183 483
+186,1820000,podkarpackie,tarnobrzeski,Powiat Tarnobrzeski,Tarnobrzeg,158 160
+187,2001000,podlaskie,augustowski,Powiat Augustowski,Augustów,172 953
+188,2002000,podlaskie,białostocki,Powiat Białostocki,Białystok,350 000
+189,2003000,podlaskie,bielski,Powiat Bielski,Bielsk Podlaski,161 085
+190,2004000,podlaskie,grajewski,Powiat Grajewski,Grajewo,140 376
+191,2005000,podlaskie,hajnowski,Powiat Hajnowski,Hajnówka,125 973
+192,2006000,podlaskie,kolneński,Powiat Kolneński,Kolno,113 661
+193,2007000,podlaskie,łomżyński,Powiat Łomżyński,Łomża,152 457
+194,2008000,podlaskie,moniecki,Powiat Moniecki,Mońki,120 210
+195,2009000,podlaskie,sejneński,Powiat Sejneński,Sejny,100 000
+196,2010000,podlaskie,siemiatycki,Powiat Siemiatycki,Siemiatycze,130 854
+197,2011000,podlaskie,sokólski,Powiat Sokólski,Sokółka,197 649
+198,2012000,podlaskie,suwalski,Powiat Suwalski,Suwałki,106 731
+199,2013000,podlaskie,wysokomazowiecki,Powiat Wysokomazowiecki,Wysokie Mazowieckie,169 224
+200,2014000,podlaskie,zambrowski,Powiat Zambrowski,Zambrów,129 573
+201,2201000,pomorskie,bytowski,Powiat Bytowski,Bytów,237 342
+202,2202000,pomorskie,chojnicki,Powiat Chojnicki,Chojnice,292 983
+203,2203000,pomorskie,człuchowski,Powiat Człuchowski,Człuchów,167 505
+204,2204000,pomorskie,gdański,Powiat Gdański,Pruszcz Gdański,100 000
+205,2205000,pomorskie,kartuski,Powiat Kartuski,Kartuzy,350 000
+206,2206000,pomorskie,kościerski,Powiat Kościerski,Kościerzyna,218 769
+207,2207000,pomorskie,kwidzyński,Powiat Kwidzyński,Kwidzyn,248 889
+208,2208000,pomorskie,lęborski,Powiat Lęborski,Lębork,198 249
+209,2209000,pomorskie,malborski,Powiat Malborski,Malbork,189 612
+210,2210000,pomorskie,nowodworski,Powiat Nowodworski,Nowy Dwór Gdański,106 314
+211,2211000,pomorskie,pucki,Powiat Pucki,Puck,262 704
+212,2212000,pomorskie,słupski,Powiat Słupski,Słupsk,296 496
+213,2213000,pomorskie,starogardzki,Powiat Starogardzki,Starogard Gdański,350 000
+214,2216000,pomorskie,sztumski,Powiat Sztumski,Sztum,123 312
+215,2214000,pomorskie,tczewski,Powiat Tczewski,Tczew,345 660
+216,2215000,pomorskie,wejherowski,Powiat Wejherowski,Wejherowo,350 000
+217,2401000,śląskie,będziński,Powiat Będziński,Będzin,100 000
+218,2402000,śląskie,bielski,Powiat Bielski,Bielsko-Biała,100 000
+219,2414000,śląskie,bieruńsko-lędziński,Powiat Bieruńsko-Lędziński,Bieruń,100 000
+220,2403000,śląskie,cieszyński,Powiat Cieszyński,Cieszyn,350 000
+221,2404000,śląskie,częstochowski,Powiat Częstochowski,Częstochowa,350 000
+222,2405000,śląskie,gliwicki,Powiat Gliwicki,Gliwice,346 248
+223,2406000,śląskie,kłobucki,Powiat Kłobucki,Kłobuck,252 990
+224,2407000,śląskie,lubliniecki,Powiat Lubliniecki,Lubliniec,228 327
+225,2408000,śląskie,mikołowski,Powiat Mikołowski,Mikołów,100 000
+226,2409000,śląskie,myszkowski,Powiat Myszkowski,Myszków,211 458
+227,2410000,śląskie,pszczyński,Powiat Pszczyński,Pszczyna,100 000
+228,2411000,śląskie,raciborski,Powiat Raciborski,Racibórz,322 230
+229,2412000,śląskie,rybnicki,Powiat Rybnicki,Rybnik,234 498
+230,2413000,śląskie,tarnogórski,Powiat Tarnogórski,Tarnowskie Góry,100 000
+231,2415000,śląskie,wodzisławski,Powiat Wodzisławski,Wodzisław Śląski,350 000
+232,2416000,śląskie,zawierciański,Powiat Zawierciański,Zawiercie,350 000
+233,2417000,śląskie,żywiecki,Powiat Żywiecki,Żywiec,350 000
+234,2601000,świętokrzyskie,buski,Powiat Buski,Busko-Zdrój,213 375
+235,2602000,świętokrzyskie,jędrzejowski,Powiat Jędrzejowski,Jedrzejów,254 724
+236,2603000,świętokrzyskie,kazimierski,Powiat Kazimierski,Kazimierza Wielka,100 020
+237,2604000,świętokrzyskie,kielecki,Powiat Kielecki,Kielce,350 000
+238,2605000,świętokrzyskie,konecki,Powiat Konecki,Końskie,237 216
+239,2606000,świętokrzyskie,opatowski,Powiat Opatowski,Opatów,154 575
+240,2607000,świętokrzyskie,ostrowiecki,Powiat Ostrowiecki,Ostrowiec Świętokrzyski,323 133
+241,2608000,świętokrzyskie,pińczowski,Powiat Pińczowski,Pińczów,115 461
+242,2609000,świętokrzyskie,sandomierski,Powiat Sandomierski,Sandomierz,229 038
+243,2610000,świętokrzyskie,skarżyski,Powiat Skarżyski,Skarżysko – Kamienna,219 489
+244,2611000,świętokrzyskie,starachowicki,Powiat Starachowicki,Starachowice,265 647
+245,2612000,świętokrzyskie,staszowski,Powiat Staszowski,Staszów,213 750
+246,2613000,świętokrzyskie,włoszczowski,Powiat Włoszczowski,Włoszczowa,134 229
+247,2801000,warmińsko-mazurskie,bartoszycki,Powiat Bartoszycki,Bartoszyce,169 686
+248,2802000,warmińsko-mazurskie,braniewski,Powiat Braniewski,Braniewo,122 328
+249,2803000,warmińsko-mazurskie,działdowski,Powiat Działdowski,Działdowo,194 304
+250,2804000,warmińsko-mazurskie ,elbląski,Powiat Elbląski,Elbląg,170 958
+251,2805000,warmińsko-mazurskie,ełcki,Powiat Ełcki,Ełk,274 185
+252,2806000,warmińsko-mazurskie,giżycki,Powiat Giżycki,Giżycko,168 681
+253,2818000,warmińsko-mazurskie,gołdapski,Powiat Gołdapski,Gołdap,100 000
+254,2807000,warmińsko-mazurskie,iławski,Powiat Iławski,Iława,277 932
+255,2808000,warmińsko-mazurskie,kętrzyński,Powiat Kętrzyński,Kętrzyn,185 316
+256,2809000,warmińsko-mazurskie,lidzbarski,Powiat Lidzbarski,Lidzbark Warmiński,122 556
+257,2810000,warmińsko-mazurskie,mrągowski,Powiat Mrągowski,Mrągowo,148 317
+258,2811000,warmińsko-mazurskie,nidzicki,Powiat Nidzicki,Nidzica,100 000
+259,2812000,warmińsko-mazurskie,nowomiejski,Powiat Nowomiejski,Nowe Miasto Lubawskie,131 163
+260,2813000,warmińsko-mazurskie,olecki,Powiat Olecki,Olecko,101 979
+261,2814000,warmińsko-mazurskie,olsztyński,Powiat Olsztyński,Olsztyn,350 000
+262,2815000,warmińsko-mazurskie,ostródzki,Powiat Ostródzki,Ostróda,310 476
+263,2816000,warmińsko-mazurskie,piski,Powiat Piski,Pisz,167 499
+264,2817000,warmińsko-mazurskie,szczycieński,Powiat Szczycieński,Szczytno,207 267
+265,2819000,warmińsko-mazurskie,węgorzewski,Powiat Węgorzewski,Węgorzewo,100 000
+266,3001000,wielkopolskie,chodzieski,Powiat Chodzieski,Chodzież,140 472
+267,3002000,wielkopolskie,czarnkowsko-trzcianecki,Powiat Czarnkowsko-Trzcianecki,Czarnków,259 770
+268,3003000,wielkopolskie,gnieźnieński,Powiat Gnieźnieński,Gniezno,350 000
+269,3004000,wielkopolskie,gostyński,Powiat Gostyński,Gostyń,227 196
+270,3005000,wielkopolskie,grodziski,Powiat Grodziski,Grodzisk Wielkopolski,155 787
+271,3006000,wielkopolskie,jarociński,Powiat Jarociński,Jarocin,214 275
+272,3007000,wielkopolskie,kaliski,Powiat Kaliski,Kalisz,248 733
+273,3008000,wielkopolskie,kępiński,Powiat Kępiński,Kępno,100 000
+274,3009000,wielkopolskie ,kolski,Powiat Kolski,Koło,258 324
+275,3010000,wielkopolskie,koniński,Powiat Koniński,Konin,350 000
+276,3011000,wielkopolskie,kościański,Powiat Kościański,Kościan,236 598
+277,3012000,wielkopolskie,krotoszyński,Powiat Krotoszyński,Krotoszyn,230 994
+278,3013000,wielkopolskie,leszczyński,Powiat Leszczyński,Leszno,173 733
+279,3014000,wielkopolskie,międzychodzki,Powiat Międzychodzki,Międzychód,109 899
+280,3015000,wielkopolskie,nowotomyski,Powiat Nowotomyski,Nowy Tomyśl,226 728
+281,3016000,wielkopolskie,obornicki,Powiat Obornicki,Oborniki,179 463
+282,3017000,wielkopolskie,ostrowski,Powiat Ostrowski,Ostrów Wielkopolski,350 000
+283,3018000,wielkopolskie,ostrzeszowski,Powiat Ostrzeszowski,Ostrzeszów,165 795
+284,3019000,wielkopolskie,pilski,Powiat Pilski,Piła,350 000
+285,3020000,wielkopolskie,pleszewski,Powiat Pleszewski,Pleszew,188 289
+286,3021000,wielkopolskie,poznański,Powiat Poznański,Poznań,100 000
+287,3022000,wielkopolskie,rawicki,Powiat Rawicki,Rawicz,180 564
+288,3023000,wielkopolskie,słupecki,Powiat Słupecki,Słupca,176 877
+289,3024000,wielkopolskie,szamotulski,Powiat Szamotulski,Szamotuły,275 235
+290,3025000,wielkopolskie,średzki,Powiat Średzki,Środa Wielkopolska,177 447
+291,3026000,wielkopolskie,śremski,Powiat Śremski,Śrem,184 476
+292,3027000,wielkopolskie,turecki,Powiat Turecki,Turek,250 797
+293,3028000,wielkopolskie,wągrowiecki,Powiat Wągrowiecki,Wągrowiec,210 288
+294,3029000,wielkopolskie,wolsztyński,Powiat Wolsztyński,Wolsztyn,172 293
+295,3030000,wielkopolskie,wrzesiński,Powiat Wrzesiński,Września,234 111
+296,3031000,wielkopolskie,złotowski,Powiat Złotowski,Złotów,207 483
+297,3201000,zachodniopomorskie,białogardzki,Powiat Białogardzki,Białograd,141 912
+298,3202000,zachodniopomorskie,choszczeński,Powiat Choszczeński,Choszczno,143 910
+299,3203000,zachodniopomorskie,drawski,Powiat Drawski,Drawsko Pomorskie,169 446
+300,3204000,zachodniopomorskie,goleniowski,Powiat Goleniowski,Goleniów,246 930
+301,3205000,zachodniopomorskie,gryficki,Powiat Gryficki,Gryfice,179 532
+302,3206000,zachodniopomorskie,gryfiński,Powiat Gryfiński,Gryfino,243 867
+303,3207000,zachodniopomorskie,kamieński,Powiat Kamieński,Kamień Pomorski,140 076
+304,3208000,zachodniopomorskie,kołobrzeski,Powiat Kołobrzeski,Kołobrzeg,237 900
+305,3209000,zachodniopomorskie,koszaliński,Powiat Koszaliński,Koszalin,199 515
+306,3218000,zachodniopomorskie,łobeski,Powiat Łobeski,Łobez,109 458
+307,3210000,zachodniopomorskie,myśliborski,Powiat Myśliborski,Myślibórz,196 119
+308,3211000,zachodniopomorskie,policki,Powiat Policki,Police,100 000
+309,3212000,zachodniopomorskie,pyrzycki,Powiat Pyrzycki,Pyrzyce,117 606
+310,3213000,zachodniopomorskie,sławieński,Powiat Sławieński,Sławno,167 331
+311,3214000,zachodniopomorskie,stargardzki,Powiat Stargardzki,Stargard,350 000
+312,3215000,zachodniopomorskie,szczecinecki,Powiat Szczecinecki,Szczecinek,231 774
+313,3216000,zachodniopomorskie,świdwiński,Powiat Świdwiński,Świdwin,139 182
+314,3217000,zachodniopomorskie,wałecki,Powiat Wałecki,Wałcz,158 121

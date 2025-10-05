@@ -1,0 +1,46 @@
+{
+  "historyczne": {
+    "1999": 1.1272,
+    "2000": 1.0668,
+    "2001": 1.0843,
+    "2002": 1.0287,
+    "2003": 1.0198,
+    "2004": 1.0451,
+    "2005": 1.0442,
+    "2006": 1.0453,
+    "2007": 1.0579,
+    "2008": 1.0724,
+    "2009": 1.0532,
+    "2010": 1.0477,
+    "2011": 1.0639,
+    "2012": 1.0588,
+    "2013": 1.0444,
+    "2014": 1.0384,
+    "2015": 1.0351,
+    "2016": 1.0329,
+    "2017": 1.0494,
+    "2018": 1.0592,
+    "2019": 1.0658,
+    "2020": 1.0657,
+    "2021": 1.0819,
+    "2022": 1.0914,
+    "2023": 1.1440,
+    "2024": 1.1487
+  },
+  "prognozy": {
+    "krotkoterminowe": {
+      "lata": 3,
+      "wskaznik": 1.11,
+      "opis": "Prognozy krótkoterminowe (najbliższe 1-3 lata) - 11% rocznie"
+    },
+    "dlugoterminowe": {
+      "wskaznik": 1.04,
+      "opis": "Prognozy długoterminowe (po 3+ latach) - 4% rocznie zgodnie z prognozami ZUS"
+    }
+  },
+  "metadata": {
+    "zrodlo": "Oficjalne wskaźniki waloryzacji ZUS (1999-2024)",
+    "dataAktualizacji": "2025-03-25",
+    "opis": "Historyczne wskaźniki waloryzacji rocznej składek emerytalnych i kapitału początkowego ZUS"
+  }
+}
